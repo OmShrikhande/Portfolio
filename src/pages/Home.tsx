@@ -1,9 +1,27 @@
 import { motion } from 'framer-motion'
-import { ChevronDown, ExternalLink, Github, Download, ArrowRight, ShieldCheck, Cpu, Code2, Terminal } from 'lucide-react'
+import {
+  ChevronDown,
+  ExternalLink,
+  Github,
+  Download,
+  ArrowRight,
+  ShieldCheck,
+  Cpu,
+  Code2,
+  Terminal,
+  Activity,
+  Layers,
+  Sparkles,
+  Radio,
+  ShoppingBag,
+  Building2,
+  CheckCircle2,
+} from 'lucide-react'
 import { Link } from 'react-router-dom'
-import WelcomingAvatar from '@components/WelcomingAvatar'
+import HeroExecutiveShowcase from '@components/HeroExecutiveShowcase'
 import HumanizedTyping from '@components/HumanizedTyping'
 import TechSphere from '@components/TechSphere'
+import GlassCard from '@components/GlassCard'
 import { useSeason } from '@context/SeasonContext'
 
 export default function Home() {
@@ -14,381 +32,627 @@ export default function Home() {
       id: 1,
       title: 'Kalasnikavo',
       tagline: 'Multi-Modal Biometrics',
-      description: 'Dual Biometric Recognition System combining facial feature extraction and fingerprint analysis for high-assurance enterprise security.',
-      image: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&h=400&fit=crop',
+      category: 'AI & Security',
+      description:
+        'Dual Biometric Recognition Platform combining facial landmark extraction and fingerprint analysis for high-assurance enterprise security.',
+      image:
+        'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=75&auto=format&fit=crop',
       tech: ['Python', 'Flask', 'React', 'OpenCV', 'TensorFlow'],
       github: 'https://github.com/OmShrikhande/kalasnikavo',
       live: 'https://github.com/OmShrikhande/kalasnikavo',
-      featured: true,
+      badgeColor: 'border-blue-500/40 text-blue-300 bg-blue-950/60',
     },
     {
       id: 2,
-      title: 'Baba Beri App',
-      tagline: 'E-Commerce & Marketplace',
-      description: 'Full-stack community marketplace and e-commerce platform with dynamic catalog, responsive cart mechanics, and payment gateway.',
-      image: 'https://images.unsplash.com/photo-1556742049-0a67e557224f?w=600&h=400&fit=crop',
-      tech: ['React', 'JavaScript', 'Node.js', 'Express', 'MongoDB'],
-      github: 'https://github.com/OmShrikhande/BabaBeri',
-      live: 'https://github.com/OmShrikhande/BabaBeri',
-      featured: true,
+      title: 'ProxStream',
+      tagline: '24/7 Live Streaming & LiveKit SFU',
+      category: 'Media & Streaming',
+      description:
+        'High-throughput live video streaming ecosystem, interactive creator battles, mobile streaming app, and automated LiveKit WebRTC media server VPS orchestration.',
+      image: '/images/proxstream-app.jpg',
+      tech: ['LiveKit', 'WebRTC', 'React', 'Node.js', 'Docker', 'Linux'],
+      github: 'https://github.com/OmShrikhande/livekit--Vps-Deployment',
+      live: 'https://github.com/OmShrikhande/livekit--Vps-Deployment',
+      badgeColor: 'border-purple-500/40 text-purple-300 bg-purple-950/60',
     },
     {
       id: 3,
       title: 'Zdron & Headless MT5',
       tagline: 'Algorithmic Trading Bots',
-      description: 'Zero Drawdown algorithmic trading bot, headless MetaTrader 5 execution engine, and Forex currency pair correlation analysis.',
-      image: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&h=400&fit=crop',
+      category: 'FinTech',
+      description:
+        'Zero Drawdown algorithmic trading bot, headless MetaTrader 5 execution engine, and Forex currency pair correlation analysis with Telegram alerts.',
+      image:
+        'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=75&auto=format&fit=crop',
       tech: ['Python', 'MQL5', 'MetaTrader 5', 'Telegram API'],
       github: 'https://github.com/OmShrikhande/zdron',
       live: 'https://github.com/OmShrikhande/headless-MT5',
-      featured: true,
+      badgeColor: 'border-emerald-500/40 text-emerald-300 bg-emerald-950/60',
     },
     {
       id: 4,
-      title: 'Capita Prime HMS & Gym',
-      tagline: 'Enterprise Management',
-      description: 'Comprehensive facility management system handling membership subscriptions, automated billing cycles, scheduling, and attendance tracking.',
-      image: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&h=400&fit=crop',
-      tech: ['JavaScript', 'Node.js', 'Express', 'SQL', 'Tailwind'],
-      github: 'https://github.com/OmShrikhande/gym-management-system',
-      live: 'https://github.com/OmShrikhande/gym-management-system',
-      featured: true,
+      title: 'Capita Prime Diagnostic System',
+      tagline: 'Diagnostic Lab Management & HMS',
+      category: 'Healthcare & Clinical',
+      description:
+        'Comprehensive healthcare diagnostic management platform handling patient electronic health records (EHR), clinical pathology lab tests, automated report generation, and billing.',
+      image:
+        'https://images.unsplash.com/photo-1516549655169-df83a0774514?w=800&q=75&auto=format&fit=crop',
+      tech: ['React', 'Node.js', 'Express', 'SQL', 'REST API'],
+      github: 'https://github.com/OmShrikhande',
+      live: 'https://github.com/OmShrikhande',
+      badgeColor: 'border-cyan-500/40 text-cyan-300 bg-cyan-950/60',
     },
     {
       id: 5,
-      title: 'ProxStream & LiveKit VPS',
-      tagline: 'Real-Time WebRTC Media',
-      description: 'Low-latency live video streaming architecture and automated VPS media server orchestration using LiveKit WebRTC and Docker clusters.',
-      image: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&h=400&fit=crop',
-      tech: ['LiveKit', 'WebRTC', 'JavaScript', 'Linux', 'Docker'],
-      github: 'https://github.com/OmShrikhande/livekit--Vps-Deployment',
-      live: 'https://github.com/OmShrikhande/livekit--Vps-Deployment',
-      featured: true,
+      title: 'Gym Management System',
+      tagline: 'Fitness Facility & Memberships',
+      category: 'Enterprise Management',
+      description:
+        'Full-scale fitness center management suite automating member subscription lifecycles, automated invoice generation, trainer scheduling, and check-in logs.',
+      image:
+        'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=75&auto=format&fit=crop',
+      tech: ['JavaScript', 'Node.js', 'Express', 'SQL', 'Tailwind'],
+      github: 'https://github.com/OmShrikhande/gym-management-system',
+      live: 'https://github.com/OmShrikhande/gym-management-system',
+      badgeColor: 'border-emerald-500/40 text-emerald-300 bg-emerald-950/60',
     },
     {
       id: 6,
       title: 'Eva Dropping',
       tagline: 'Encrypted P2P Transfer',
-      description: 'Lightweight zero-cloud local wireless file transfer system between laptop and mobile over the same Wi-Fi network.',
-      image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc51?w=600&h=400&fit=crop',
+      category: 'Networking',
+      description:
+        'Lightweight zero-cloud local wireless file transfer system between laptop and mobile devices over the same Wi-Fi network.',
+      image:
+        'https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=800&q=75&auto=format&fit=crop',
       tech: ['Node.js', 'Express', 'HTML5', 'WebSockets'],
       github: 'https://github.com/OmShrikhande/eva-droping',
       live: 'https://github.com/OmShrikhande/eva-droping',
-      featured: true,
+      badgeColor: 'border-teal-500/40 text-teal-300 bg-teal-950/60',
     },
   ]
 
   const keyStats = [
     { label: 'Public Repositories', value: '52+' },
-    { label: 'Engineering Focus', value: 'Full-Stack & Cloud' },
-    { label: 'Biometrics & AI', value: 'Computer Vision' },
-    { label: 'Architecture', value: 'Microservices & Real-Time' },
+    { label: 'Years Experience', value: '4+' },
+    { label: 'Biometrics & Security', value: 'Production' },
+    { label: 'Base Location', value: 'Nagpur, IN' },
   ]
 
   return (
-    <div className="min-h-screen pt-24 pb-20 relative overflow-hidden">
-      {/* Hero Section */}
-      <section className="container mx-auto px-4 sm:px-6 min-h-[calc(100vh-120px)] flex flex-col justify-center relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
-          
-          {/* Left Hero Content */}
+    <div className="min-h-screen pt-20 pb-16 relative overflow-hidden">
+      {/* ━━━━━━━━━━━ 1. HERO SECTION ━━━━━━━━━━━ */}
+      <section className="container mx-auto px-4 sm:px-6 min-h-[calc(100vh-90px)] flex flex-col justify-center relative z-10 max-w-7xl">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center py-6 sm:py-10">
+          {/* Left Column: Executive Liquid Glass Cockpit */}
           <motion.div
             initial={{ opacity: 0, y: 25 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
             className="lg:col-span-7 flex flex-col justify-center"
           >
-            {/* Seasonal & Role Pill */}
-            <div className="flex flex-wrap items-center gap-2.5 mb-6">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-slate-900/80 border border-white/10 text-slate-300 backdrop-blur-md">
-                <span>{theme.icon}</span>
-                <span className="font-mono text-slate-300">{theme.badgeText}</span>
-              </span>
+            <div className="liquid-glass p-6 sm:p-8 md:p-10 rounded-3xl relative z-10">
+              {/* Status Indicator Pill in Liquid Glass */}
+              <div className="flex flex-wrap items-center gap-2.5 mb-6">
+                <span className="liquid-glass-pill inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-mono font-semibold text-[var(--color-text-primary)]">
+                  <span className="relative flex h-2 w-2">
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[var(--color-accent)] opacity-75"></span>
+                    <span className="relative inline-flex rounded-full h-2 w-2 bg-[var(--color-accent)]"></span>
+                  </span>
+                  <span className="tracking-wide">SYSTEM ARCHITECT</span>
+                  <span className="opacity-40">/</span>
+                  <span className="text-[var(--color-accent)] font-bold">OPEN FOR WORK</span>
+                </span>
+              </div>
 
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium bg-sky-950/60 border border-sky-800/40 text-sky-300">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                Software Architect & Builder
-              </span>
-            </div>
+              {/* Authoritative Title & Humanized Typing */}
+              <div className="mb-6">
+                <span className="text-xs uppercase tracking-widest font-mono text-[var(--color-accent)] font-semibold block mb-2">
+                  FULL-STACK SOFTWARE ENGINEER & DISTRIBUTED SYSTEMS
+                </span>
+                <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tight text-[var(--color-text-primary)] leading-[1.05] mb-3">
+                  Om Shrikhande
+                </h1>
 
-            {/* Humanized Heading & Typing Cadence */}
-            <div className="mb-6">
-              <span className="text-xs uppercase tracking-widest font-mono text-sky-400 block mb-2">
-                Full-Stack Software Engineer
-              </span>
-              <h1 className="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-white leading-[1.08] mb-3">
-                Om Shrikhande
-              </h1>
-              <div className="text-xl sm:text-2xl md:text-3xl font-semibold text-slate-300 min-h-[44px] flex items-center">
-                <HumanizedTyping
-                  phrases={[
-                    "Building scalable web applications.",
-                    "Architecting real-time trading engines.",
-                    "Researching biometric recognition & AI.",
-                    "Crafting high-throughput cloud backends.",
-                    "Designing intuitive user experiences.",
-                  ]}
-                  className="gradient-text-accent font-sans"
-                  typingSpeed={55}
-                  pauseDuration={2400}
-                />
+                {/* Sleek Minimal Accent Bar */}
+                <div className="h-1 w-24 bg-[var(--color-accent)] rounded-full mb-4 shadow-[0_0_15px_var(--color-accent-glow)]" />
+
+                <div className="text-lg sm:text-2xl md:text-3xl font-bold text-[var(--color-text-primary)] min-h-[56px] sm:min-h-[64px] leading-snug">
+                  <HumanizedTyping
+                    phrases={[
+                      'Building low-latency algorithmic trading bots.',
+                      'Engineering multi-modal biometric security.',
+                      'Deploying real-time WebRTC streaming clusters.',
+                      'Architecting concurrent Node.js & React 19 apps.',
+                    ]}
+                    className="gradient-text-accent font-sans"
+                    typingSpeed={45}
+                    pauseDuration={2400}
+                  />
+                </div>
+              </div>
+
+              {/* Value Proposition */}
+              <p className="text-sm sm:text-base md:text-lg text-[var(--color-text-secondary)] max-w-2xl mb-8 leading-relaxed font-normal">
+                Full-stack software engineer with <strong>52+ open-source repositories</strong> on GitHub.
+                Specialized in high-throughput trading execution engines, biometric computer vision
+                systems, and low-latency cloud infrastructure with React, Node.js, and Python.
+              </p>
+
+              {/* CTAs & Liquid Glass Buttons */}
+              <div className="flex flex-wrap items-center gap-3.5 mb-8">
+                <Link
+                  to="/projects"
+                  className="px-6 py-3.5 rounded-xl font-semibold text-sm text-white bg-[var(--color-accent)] hover:opacity-90 transition-all duration-300 shadow-[0_0_25px_var(--color-accent-glow)] flex items-center gap-2 group"
+                >
+                  <span>Explore Production Systems</span>
+                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                </Link>
+
+                <Link
+                  to="/contact"
+                  className="liquid-glass-btn px-6 py-3.5 rounded-xl font-semibold text-sm text-[var(--color-text-primary)] flex items-center gap-2"
+                >
+                  Get In Touch
+                </Link>
+              </div>
+
+              {/* Metric Counters Shelf in Liquid Glass */}
+              <div className="liquid-glass-pill p-3.5 sm:p-4.5 rounded-2xl grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-2 xl:gap-4 border border-[var(--color-chrome-border)]/70">
+                {keyStats.map((stat, idx) => {
+                  const isLong = stat.value.length > 4
+                  return (
+                    <div
+                      key={idx}
+                      className={`flex flex-col justify-center min-w-0 px-2 sm:px-2.5 ${
+                        idx === 0
+                          ? 'border-r border-[var(--color-chrome-border)]/60'
+                          : idx === 1
+                          ? 'sm:border-r border-[var(--color-chrome-border)]/60'
+                          : idx === 2
+                          ? 'border-r border-[var(--color-chrome-border)]/60'
+                          : ''
+                      }`}
+                    >
+                      <span
+                        className={`font-black text-[var(--color-text-primary)] tracking-tight font-mono leading-tight whitespace-nowrap overflow-hidden text-ellipsis ${
+                          isLong
+                            ? 'text-sm sm:text-[15px] xl:text-lg'
+                            : 'text-xl sm:text-2xl xl:text-3xl'
+                        }`}
+                        title={stat.value}
+                      >
+                        {stat.value}
+                      </span>
+                      <span
+                        className="text-[10px] sm:text-[11px] xl:text-xs text-[var(--color-text-muted)] mt-0.5 font-medium leading-tight line-clamp-1"
+                        title={stat.label}
+                      >
+                        {stat.label}
+                      </span>
+                    </div>
+                  )
+                })}
               </div>
             </div>
-
-            {/* Value Proposition */}
-            <p className="text-base sm:text-lg text-slate-300 max-w-2xl mb-8 leading-relaxed font-normal">
-              Specialized in building robust web applications, biometric security systems, and high-throughput real-time architectures with React, Node.js, Python, and cloud infrastructure.
-            </p>
-
-            {/* CTAs */}
-            <div className="flex flex-wrap items-center gap-4 mb-12">
-              <Link
-                to="/projects"
-                className="px-6 py-3.5 rounded-xl font-semibold text-sm text-slate-950 bg-slate-100 hover:bg-white transition-all duration-300 shadow-md hover:shadow-lg flex items-center gap-2 group"
-              >
-                <span>Explore Featured Work</span>
-                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-              </Link>
-
-              <Link
-                to="/contact"
-                className="px-6 py-3.5 rounded-xl font-semibold text-sm text-slate-200 bg-slate-900/80 hover:bg-slate-800 border border-white/10 hover:border-white/20 transition-all duration-300 backdrop-blur-md"
-              >
-                Get In Touch
-              </Link>
-
-              <a
-                href="/CV curicullum vite.pdf"
-                download
-                className="px-5 py-3.5 rounded-xl font-semibold text-sm text-slate-400 hover:text-white bg-transparent hover:bg-white/5 border border-transparent hover:border-white/10 transition-all duration-300 flex items-center gap-2"
-              >
-                <Download className="w-4 h-4" />
-                <span>Curriculum Vitae</span>
-              </a>
-            </div>
-
-            {/* Quick Metrics Bar */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-white/10">
-              {keyStats.map((stat, idx) => (
-                <div key={idx} className="flex flex-col">
-                  <span className="text-xl sm:text-2xl font-bold text-white tracking-tight font-mono">
-                    {stat.value}
-                  </span>
-                  <span className="text-xs text-slate-400 mt-0.5">
-                    {stat.label}
-                  </span>
-                </div>
-              ))}
-            </div>
           </motion.div>
 
-          {/* Right Hero: Free-Sized Transparent Welcoming Waving Avatar */}
+          {/* Right Column: Executive Studio Showcase (Full Body Cutout & System Console Toggle) */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
+            initial={{ opacity: 0, scale: 0.96 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.7, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:col-span-5 flex items-center justify-center relative"
+            className="lg:col-span-5 flex items-center justify-center relative w-full"
           >
-            <WelcomingAvatar />
+            <HeroExecutiveShowcase />
           </motion.div>
-
         </div>
 
         {/* Scroll Indicator */}
-        <div className="flex justify-center mt-12 mb-4">
+        <div className="flex justify-center mt-6 mb-2">
           <button
-            onClick={() => window.scrollTo({ top: window.innerHeight * 0.9, behavior: 'smooth' })}
-            className="text-slate-500 hover:text-slate-300 transition-colors p-2 rounded-full hover:bg-white/5"
-            aria-label="Scroll to featured projects"
+            onClick={() =>
+              window.scrollTo({ top: window.innerHeight * 0.88, behavior: 'smooth' })
+            }
+            className="text-[var(--color-text-muted)] hover:text-[var(--color-accent)] transition-colors p-2 rounded-full hover:bg-[var(--color-surface)]"
+            aria-label="Scroll to specialized systems"
           >
-            <ChevronDown className="w-6 h-6 animate-bounce" />
+            <ChevronDown className="w-5 h-5 animate-bounce" />
           </button>
         </div>
       </section>
 
-      {/* Tech Stack Interactive Grid */}
-      <section className="container mx-auto px-4 sm:px-6 py-16">
-        <TechSphere
-          technologies={[
-            'React',
-            'TypeScript',
-            'Node.js',
-            'Python',
-            'AWS',
-            'Docker',
-            'MongoDB',
-            'PostgreSQL',
-            'Redis',
-            'WebRTC',
-            'TensorFlow',
-            'Flask',
-          ]}
-        />
+      {/* ━━━━━━━━━━━ 2. BENTO GRID SECTION: SPECIALIZED DOMAINS ━━━━━━━━━━━ */}
+      <section className="container mx-auto px-4 sm:px-6 py-14 max-w-7xl">
+        <div className="max-w-3xl mb-10">
+          <span className="text-xs uppercase tracking-widest font-mono text-[var(--color-accent)] font-semibold block mb-2">
+            ENGINEERED DOMAINS
+          </span>
+          <h2 className="text-3xl sm:text-5xl font-black text-[var(--color-text-primary)] tracking-tight">
+            Specialized Systems & Architectures
+          </h2>
+          <p className="text-[var(--color-text-secondary)] text-sm sm:text-base mt-2">
+            A high-level architecture breakdown of the core problem domains I research and build for.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          {/* Bento Card 1: Biometrics */}
+          <GlassCard
+            variant="elevated"
+            glow="blue"
+            interactive
+            className="p-6 flex flex-col justify-between"
+          >
+            <div>
+              <div className="w-11 h-11 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-500 mb-4">
+                <ShieldCheck className="w-6 h-6" />
+              </div>
+              <h3
+                className="text-lg font-bold mb-2 transition-colors"
+                style={{ color: 'var(--color-text-primary)' }}
+              >
+                Biometrics & Computer Vision
+              </h3>
+              <p
+                className="text-xs sm:text-sm leading-relaxed"
+                style={{ color: 'var(--color-text-secondary)' }}
+              >
+                Multi-modal facial landmark recognition and fingerprint authentication algorithms
+                built with OpenCV, deep feature embeddings, and 1:N database querying.
+              </p>
+            </div>
+            <div
+              className="flex items-center gap-2 mt-4 pt-4 border-t border-[var(--color-surface-border)] text-xs font-mono font-semibold"
+              style={{ color: 'var(--color-accent)' }}
+            >
+              <span>Kalasnikavo</span>
+              <span>•</span>
+              <span>Whole DB CV</span>
+            </div>
+          </GlassCard>
+
+          {/* Bento Card 2: Trading Bots */}
+          <GlassCard
+            variant="elevated"
+            glow="gold"
+            interactive
+            className="p-6 flex flex-col justify-between"
+          >
+            <div>
+              <div className="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-500 mb-4">
+                <Activity className="w-6 h-6" />
+              </div>
+              <h3
+                className="text-lg font-bold mb-2 transition-colors"
+                style={{ color: 'var(--color-text-primary)' }}
+              >
+                Algorithmic Trading & FinTech
+              </h3>
+              <p
+                className="text-xs sm:text-sm leading-relaxed"
+                style={{ color: 'var(--color-text-secondary)' }}
+              >
+                Zero-drawdown execution bots, headless MetaTrader 5 execution engines, real-time
+                currency correlation metrics, and automated Telegram signal distribution.
+              </p>
+            </div>
+            <div
+              className="flex items-center gap-2 mt-4 pt-4 border-t border-[var(--color-surface-border)] text-xs font-mono font-semibold"
+              style={{ color: 'var(--color-accent)' }}
+            >
+              <span>zdron</span>
+              <span>•</span>
+              <span>headless-MT5</span>
+              <span>•</span>
+              <span>Bhav App</span>
+            </div>
+          </GlassCard>
+
+          {/* Bento Card 3: Real-Time WebRTC Media */}
+          <GlassCard
+            variant="elevated"
+            glow="blue"
+            interactive
+            className="p-6 flex flex-col justify-between"
+          >
+            <div>
+              <div className="w-11 h-11 rounded-xl bg-sky-500/10 border border-sky-500/20 flex items-center justify-center text-sky-500 mb-4">
+                <Radio className="w-6 h-6" />
+              </div>
+              <h3
+                className="text-lg font-bold mb-2 transition-colors"
+                style={{ color: 'var(--color-text-primary)' }}
+              >
+                Real-Time Streaming & WebRTC
+              </h3>
+              <p
+                className="text-xs sm:text-sm leading-relaxed"
+                style={{ color: 'var(--color-text-secondary)' }}
+              >
+                Ultra-low latency live media streaming infrastructure and automated VPS media server
+                deployment clusters using LiveKit WebRTC, WebSockets, and Linux Docker nodes.
+              </p>
+            </div>
+            <div
+              className="flex items-center gap-2 mt-4 pt-4 border-t border-[var(--color-surface-border)] text-xs font-mono font-semibold"
+              style={{ color: 'var(--color-accent)' }}
+            >
+              <span>ProxStream</span>
+              <span>•</span>
+              <span>LiveKit VPS</span>
+            </div>
+          </GlassCard>
+
+          {/* Bento Card 4: Capita Prime Diagnostic Management System */}
+          <GlassCard
+            variant="elevated"
+            glow="accent"
+            interactive
+            className="p-6 flex flex-col justify-between"
+          >
+            <div>
+              <div className="w-11 h-11 rounded-xl bg-[var(--color-accent-subtle)] border border-[var(--color-accent-border)] flex items-center justify-center text-[var(--color-accent)] mb-4">
+                <Building2 className="w-6 h-6" />
+              </div>
+              <h3
+                className="text-lg font-bold mb-2 transition-colors"
+                style={{ color: 'var(--color-text-primary)' }}
+              >
+                Diagnostic & Hospital Management
+              </h3>
+              <p
+                className="text-xs sm:text-sm leading-relaxed"
+                style={{ color: 'var(--color-text-secondary)' }}
+              >
+                Enterprise healthcare and diagnostic lab platform handling patient EHR, clinical pathology
+                orders, automated medical reports, and comprehensive billing.
+              </p>
+            </div>
+            <div
+              className="flex items-center gap-2 mt-4 pt-4 border-t border-[var(--color-surface-border)] text-xs font-mono font-semibold"
+              style={{ color: 'var(--color-accent)' }}
+            >
+              <span>Capita Prime</span>
+              <span>•</span>
+              <span>Diagnostic HMS</span>
+            </div>
+          </GlassCard>
+
+          {/* Bento Card 5: Enterprise Gym Management System */}
+          <GlassCard
+            variant="elevated"
+            glow="emerald"
+            interactive
+            className="p-6 flex flex-col justify-between"
+          >
+            <div>
+              <div className="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-500 mb-4">
+                <Activity className="w-6 h-6" />
+              </div>
+              <h3
+                className="text-lg font-bold mb-2 transition-colors"
+                style={{ color: 'var(--color-text-primary)' }}
+              >
+                Gym & Fitness Facility Suite
+              </h3>
+              <p
+                className="text-xs sm:text-sm leading-relaxed"
+                style={{ color: 'var(--color-text-secondary)' }}
+              >
+                Full-scale health club and gym management system automating member subscription lifecycles,
+                turnstile gate access logs, trainer schedules, and recurring invoices.
+              </p>
+            </div>
+            <div
+              className="flex items-center gap-2 mt-4 pt-4 border-t border-[var(--color-surface-border)] text-xs font-mono font-semibold"
+              style={{ color: 'var(--color-accent)' }}
+            >
+              <span>Gym System</span>
+              <span>•</span>
+              <span>Member Lifecycle</span>
+            </div>
+          </GlassCard>
+
+          {/* Bento Card 6: Local Networking & Open Source */}
+          <GlassCard
+            variant="elevated"
+            glow="blue"
+            interactive
+            className="p-6 flex flex-col justify-between"
+          >
+            <div>
+              <div className="w-11 h-11 rounded-xl bg-[var(--color-code-bg)] border border-[var(--color-surface-border)] flex items-center justify-center text-[var(--color-text-primary)] mb-4">
+                <Code2 className="w-6 h-6" />
+              </div>
+              <h3
+                className="text-lg font-bold mb-2 transition-colors"
+                style={{ color: 'var(--color-text-primary)' }}
+              >
+                52+ Repositories & Utilities
+              </h3>
+              <p
+                className="text-xs sm:text-sm leading-relaxed"
+                style={{ color: 'var(--color-text-secondary)' }}
+              >
+                Zero-cloud encrypted local Wi-Fi file transfer (eva-droping), Android accessibility
+                automation (Auto Reel Scroller), encrypted LAN notepad (NullTor), and mobile transit.
+              </p>
+            </div>
+            <div
+              className="flex items-center gap-2 mt-4 pt-4 border-t border-[var(--color-surface-border)] text-xs font-mono font-semibold"
+              style={{ color: 'var(--color-accent)' }}
+            >
+              <span>eva-droping</span>
+              <span>•</span>
+              <span>NullTor</span>
+              <span>•</span>
+              <span>Viscous</span>
+            </div>
+          </GlassCard>
+        </div>
       </section>
 
-      {/* Featured Projects Section */}
-      <section className="container mx-auto px-4 sm:px-6 py-20">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-14 gap-4">
+      {/* ━━━━━━━━━━━ 3. FEATURED PROJECTS SHOWCASE ━━━━━━━━━━━ */}
+      <section className="container mx-auto px-4 sm:px-6 py-14 max-w-7xl">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
           <div>
-            <span className="text-xs uppercase tracking-widest font-mono text-sky-400 block mb-2">
-              Engineered Solutions
+            <span className="text-xs uppercase tracking-widest font-mono text-[var(--color-accent)] font-semibold block mb-2">
+              PRODUCTION CASE STUDIES
             </span>
-            <h2 className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
+            <h2 className="text-3xl sm:text-5xl font-black text-[var(--color-text-primary)] tracking-tight">
               Featured Projects
             </h2>
           </div>
           <Link
             to="/projects"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-slate-300 hover:text-white group"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-text-secondary)] hover:text-[var(--color-accent)] group transition-colors"
           >
-            <span>View All Repositories</span>
+            <span>View All 14+ Repositories</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {featuredProjects.map((project) => (
-            <div
+            <GlassCard
               key={project.id}
-              className="glass-hover rounded-2xl overflow-hidden flex flex-col justify-between group border border-white/10"
+              variant="elevated"
+              interactive
+              className="overflow-hidden flex flex-col justify-between group border border-[var(--color-surface-border)]"
             >
               <div>
                 {/* Project Image Banner */}
-                <div className="relative h-52 overflow-hidden bg-slate-900">
+                <div className="relative h-48 overflow-hidden bg-[var(--color-code-bg)]">
                   <img
                     src={project.image}
                     alt={project.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                     loading="lazy"
+                    onError={(e) => {
+                      const target = e.currentTarget
+                      target.onerror = null
+                      target.src = 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=75&auto=format&fit=crop'
+                    }}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent" />
-                  
-                  <div className="absolute top-4 left-4">
-                    <span className="px-3 py-1 rounded-full text-[11px] font-semibold bg-slate-900/90 text-sky-300 border border-sky-500/30 backdrop-blur-md">
-                      {project.tagline}
+                  <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-surface)] via-transparent to-transparent opacity-85" />
+
+                  <div className="absolute top-3 left-3">
+                    <span
+                      className={`px-3 py-1 rounded-full text-[11px] font-semibold border backdrop-blur-md ${project.badgeColor}`}
+                    >
+                      {project.category}
                     </span>
                   </div>
 
-                  <div className="absolute top-4 right-4 flex gap-2">
+                  <div className="absolute top-3 right-3 flex gap-2">
                     <a
                       href={project.github}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="p-2 rounded-lg bg-slate-900/80 hover:bg-slate-800 text-slate-300 hover:text-white transition-colors border border-white/10"
+                      className="p-2 rounded-lg bg-[var(--color-surface)] hover:bg-[var(--color-surface-hover)] text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)] transition-colors border border-[var(--color-surface-border)] hover:border-[var(--color-accent)]"
                       aria-label={`${project.title} GitHub repository`}
                     >
-                      <Github size={16} />
+                      <Github size={15} />
                     </a>
                     <a
                       href={project.live}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="p-2 rounded-lg bg-slate-900/80 hover:bg-slate-800 text-slate-300 hover:text-white transition-colors border border-white/10"
+                      className="p-2 rounded-lg bg-[var(--color-surface)] hover:bg-[var(--color-surface-hover)] text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)] transition-colors border border-[var(--color-surface-border)] hover:border-[var(--color-accent)]"
                       aria-label={`${project.title} live demo`}
                     >
-                      <ExternalLink size={16} />
+                      <ExternalLink size={15} />
                     </a>
                   </div>
                 </div>
 
-                {/* Details */}
+                {/* Body Content */}
                 <div className="p-6">
-                  <h3 className="text-xl font-bold text-white mb-2 group-hover:text-sky-300 transition-colors">
+                  <h3
+                    className="text-xl font-bold group-hover:text-[var(--color-accent)] transition-colors"
+                    style={{ color: 'var(--color-text-primary)' }}
+                  >
                     {project.title}
                   </h3>
-                  <p className="text-slate-400 text-sm leading-relaxed mb-6">
+                  <p
+                    className="text-xs font-mono font-semibold mt-1 mb-3"
+                    style={{ color: 'var(--color-accent)' }}
+                  >
+                    {project.tagline}
+                  </p>
+                  <p
+                    className="text-xs sm:text-sm line-clamp-3 leading-relaxed"
+                    style={{ color: 'var(--color-text-secondary)' }}
+                  >
                     {project.description}
                   </p>
                 </div>
               </div>
 
-              {/* Technologies */}
-              <div className="px-6 pb-6 pt-0">
-                <div className="flex flex-wrap gap-1.5 pt-4 border-t border-white/5">
-                  {project.tech.map((t) => (
+              {/* Technologies Tag Footer */}
+              <div className="p-6 pt-0">
+                <div className="flex flex-wrap gap-1.5 pt-4 border-t border-[var(--color-surface-border)]">
+                  {project.tech.map((t, idx) => (
                     <span
-                      key={t}
-                      className="px-2.5 py-1 rounded-md text-[11px] font-mono bg-slate-900/80 text-slate-300 border border-white/5"
+                      key={idx}
+                      className="px-2.5 py-0.5 rounded-md text-[11px] font-mono bg-[var(--color-code-bg)] text-[var(--color-text-primary)] border border-[var(--color-surface-border)] font-medium"
                     >
                       {t}
                     </span>
                   ))}
                 </div>
               </div>
-            </div>
+            </GlassCard>
           ))}
         </div>
       </section>
 
-      {/* Engineering Pillars */}
-      <section className="container mx-auto px-4 sm:px-6 py-16">
-        <div className="glass rounded-3xl p-8 sm:p-12 border border-white/10">
-          <div className="max-w-3xl mb-12">
-            <span className="text-xs uppercase tracking-widest font-mono text-sky-400 block mb-2">
-              Capabilities
+      {/* ━━━━━━━━━━━ 4. TECH STACK & TOOLS ECOSYSTEM ━━━━━━━━━━━ */}
+      <section id="home-tech-stack" className="container mx-auto px-4 sm:px-6 py-14 max-w-7xl">
+        <TechSphere />
+      </section>
+
+      {/* ━━━━━━━━━━━ 5. OPEN TO WORK STRIP BANNER ━━━━━━━━━━━ */}
+      <section className="container mx-auto px-4 sm:px-6 py-8 max-w-7xl">
+        <GlassCard
+          variant="elevated"
+          glow="gold"
+          className="p-8 sm:p-10 border border-amber-500/20 flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden"
+        >
+          <div className="relative z-10 max-w-2xl">
+            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-[var(--color-surface)] border border-emerald-500/30 text-emerald-600 dark:text-emerald-400 mb-3 shadow-sm">
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              Available for immediate impact
             </span>
-            <h3 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
-              Full-Lifecycle Engineering Standards
-            </h3>
-            <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
-              Every system is engineered for resilience, clean maintainability, and measurable performance.
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[var(--color-text-primary)] tracking-tight">
+              Let's Build Something High-Impact Together
+            </h2>
+            <p className="text-[var(--color-text-secondary)] text-xs sm:text-sm mt-2 leading-relaxed">
+              Open for full-time engineering roles, freelance architectural consulting, and
+              high-throughput system development. Based in Nagpur, India · Open to remote worldwide.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="p-6 rounded-2xl bg-slate-900/60 border border-white/5">
-              <div className="w-10 h-10 rounded-xl bg-sky-950 border border-sky-800/40 flex items-center justify-center text-sky-400 mb-4">
-                <Code2 className="w-5 h-5" />
-              </div>
-              <h4 className="text-lg font-bold text-white mb-2">Frontend Craft</h4>
-              <p className="text-sm text-slate-400 leading-relaxed">
-                Responsive architectures with React 19, TypeScript, and modern state paradigms delivering sub-second experiences.
-              </p>
-            </div>
-
-            <div className="p-6 rounded-2xl bg-slate-900/60 border border-white/5">
-              <div className="w-10 h-10 rounded-xl bg-indigo-950 border border-indigo-800/40 flex items-center justify-center text-indigo-400 mb-4">
-                <Cpu className="w-5 h-5" />
-              </div>
-              <h4 className="text-lg font-bold text-white mb-2">Backend & Real-Time</h4>
-              <p className="text-sm text-slate-400 leading-relaxed">
-                Node.js & Python REST/WebSocket APIs, distributed databases, caching with Redis, and biometrics processing.
-              </p>
-            </div>
-
-            <div className="p-6 rounded-2xl bg-slate-900/60 border border-white/5">
-              <div className="w-10 h-10 rounded-xl bg-emerald-950 border border-emerald-800/40 flex items-center justify-center text-emerald-400 mb-4">
-                <ShieldCheck className="w-5 h-5" />
-              </div>
-              <h4 className="text-lg font-bold text-white mb-2">Cloud & Security</h4>
-              <p className="text-sm text-slate-400 leading-relaxed">
-                Containerized Docker deployments, VPS orchestration, LiveKit WebRTC clustering, and secure data access controls.
-              </p>
-            </div>
+          <div className="relative z-10 flex flex-wrap items-center gap-3">
+            <Link
+              to="/contact"
+              className="px-6 py-3 rounded-xl bg-[var(--color-accent)] hover:opacity-90 text-white font-semibold text-xs sm:text-sm transition-all shadow-[0_0_20px_var(--color-accent-glow)] flex items-center gap-2"
+            >
+              <span>Get In Touch</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+            {/* <a
+              href="/CV curicullum vite.pdf"
+              download
+              className="px-5 py-3 rounded-xl bg-[var(--color-surface)] hover:bg-[var(--color-surface-hover)] border border-[var(--color-surface-border)] text-[var(--color-text-primary)] font-semibold text-xs sm:text-sm transition-colors flex items-center gap-2"
+            >
+              <Download className="w-4 h-4" />
+              <span>Download CV</span>
+            </a> */}
           </div>
-        </div>
-      </section>
-
-      {/* Terminal Call to Action */}
-      <section className="container mx-auto px-4 sm:px-6 py-16 text-center">
-        <div className="max-w-2xl mx-auto flex flex-col items-center">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-900 border border-white/10 text-xs font-mono text-slate-300 mb-6">
-            <Terminal className="w-3.5 h-3.5 text-sky-400" />
-            <span>Interactive CLI available</span>
-          </div>
-          <h3 className="text-2xl sm:text-4xl font-bold text-white mb-4">
-            Prefer a developer console?
-          </h3>
-          <p className="text-slate-400 text-sm sm:text-base mb-8">
-            Explore my experience, projects, and trigger system commands directly inside the interactive terminal emulator.
-          </p>
-          <Link
-            to="/terminal"
-            className="px-6 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-white/10 text-sm font-mono text-sky-400 hover:text-white transition-colors"
-          >
-            Launch Terminal &gt;_
-          </Link>
-        </div>
+        </GlassCard>
       </section>
     </div>
   )

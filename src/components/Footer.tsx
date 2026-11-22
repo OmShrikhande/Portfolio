@@ -1,112 +1,120 @@
-import { Github, Linkedin, Twitter, Mail, ArrowUp, Heart } from 'lucide-react'
 import { Link } from 'react-router-dom'
+import { Github, Linkedin, Mail, ArrowUp } from 'lucide-react'
 
 export default function Footer() {
-  const currentYear = new Date().getFullYear()
-
-  const socialLinks = [
-    { icon: Github, href: 'https://github.com/OmShrikhande', label: 'GitHub' },
-    { icon: Linkedin, href: 'https://linkedin.com/in/om-shrikhande-37108926a', label: 'LinkedIn' },
-    { icon: Twitter, href: 'https://twitter.com/OmShrikhande', label: 'Twitter' },
-    { icon: Mail, href: 'mailto:omshrikhande@gmail.com', label: 'Email' },
-  ]
-
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
   return (
-    <footer className="relative border-t border-white/10 bg-slate-950/80 backdrop-blur-xl py-14 mt-16 overflow-hidden">
-      <div className="container mx-auto px-4 sm:px-6">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
-          {/* Identity & Bio */}
-          <div className="md:col-span-2">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-8 h-8 rounded-full overflow-hidden border border-white/20">
+    <footer className="relative border-t border-[var(--color-surface-border)] bg-[var(--color-bg)] pt-14 pb-8 z-20 transition-colors duration-300">
+      <div className="container mx-auto px-4 sm:px-6 max-w-7xl">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-[var(--color-surface-border)]">
+          {/* Column 1: Brand & Tagline */}
+          <div className="space-y-3">
+            <Link to="/" className="flex items-center gap-2.5">
+              <div className="w-8 h-8 rounded-full overflow-hidden border border-[var(--color-surface-border)] shadow-sm">
                 <img
-                  src="/images/om-avatar.png"
+                  src="/images/om-portrait.jpg"
                   alt="Om Shrikhande"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-top"
                 />
               </div>
-              <h3 className="text-xl font-bold text-white tracking-tight">
-                Om Shrikhande
-              </h3>
-            </div>
-            <p className="text-slate-400 text-sm max-w-md leading-relaxed mb-4">
-              Full-Stack Software Engineer & System Architect specializing in high-performance web applications, biometric recognition systems, and real-time cloud architectures.
-            </p>
-            <p className="text-xs text-slate-500 font-mono">
-              Designed & Built with bespoke craft. No generic AI templates.
+              <span className="font-bold text-[var(--color-text-primary)] tracking-tight">Om Shrikhande</span>
+            </Link>
+            <p className="text-[var(--color-text-secondary)] text-xs sm:text-sm leading-relaxed max-w-sm">
+              Full-Stack Software Engineer & System Architect. Engineering resilient digital
+              platforms, multi-modal biometrics, algorithmic trading bots, and low-latency WebRTC
+              pipelines.
             </p>
           </div>
 
-          {/* Quick Navigation */}
-          <div>
-            <h4 className="text-xs uppercase font-mono tracking-wider text-slate-300 font-semibold mb-4">
+          {/* Column 2: Quick Navigation */}
+          <div className="space-y-3">
+            <h4 className="text-xs font-mono uppercase tracking-wider text-[var(--color-accent)] font-semibold">
               Navigation
             </h4>
-            <ul className="space-y-2.5 text-sm">
-              {[
-                { name: 'Home', path: '/' },
-                { name: 'About Profile', path: '/about' },
-                { name: 'Featured Projects', path: '/projects' },
-                { name: 'Developer Terminal', path: '/terminal' },
-                { name: 'Contact & Hire', path: '/contact' },
-              ].map((link) => (
-                <li key={link.name}>
-                  <Link
-                    to={link.path}
-                    className="text-slate-400 hover:text-white transition-colors"
-                  >
-                    {link.name}
-                  </Link>
-                </li>
-              ))}
+            <ul className="space-y-2 text-xs sm:text-sm text-[var(--color-text-secondary)]">
+              <li>
+                <Link to="/" className="hover:text-[var(--color-text-primary)] transition-colors">
+                  Home
+                </Link>
+              </li>
+              <li>
+                <Link to="/about" className="hover:text-[var(--color-text-primary)] transition-colors">
+                  About & Background
+                </Link>
+              </li>
+              <li>
+                <Link to="/projects" className="hover:text-[var(--color-text-primary)] transition-colors">
+                  Engineered Projects (14+)
+                </Link>
+              </li>
+              <li>
+                <Link to="/terminal" className="hover:text-[var(--color-text-primary)] transition-colors">
+                  Interactive Terminal
+                </Link>
+              </li>
+              <li>
+                <Link to="/contact" className="hover:text-[var(--color-text-primary)] transition-colors">
+                  Contact & Inquiries
+                </Link>
+              </li>
             </ul>
           </div>
 
-          {/* Connect & Socials */}
-          <div>
-            <h4 className="text-xs uppercase font-mono tracking-wider text-slate-300 font-semibold mb-4">
+          {/* Column 3: Social & Status */}
+          <div className="space-y-3">
+            <h4 className="text-xs font-mono uppercase tracking-wider text-[var(--color-accent)] font-semibold">
               Connect
             </h4>
-            <div className="flex flex-wrap gap-2 mb-6">
-              {socialLinks.map((s) => {
-                const Icon = s.icon
-                return (
-                  <a
-                    key={s.label}
-                    href={s.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="p-2.5 rounded-xl bg-slate-900 border border-white/10 text-slate-400 hover:text-white hover:border-white/20 transition-colors"
-                    aria-label={s.label}
-                  >
-                    <Icon size={16} />
-                  </a>
-                )
-              })}
+            <div className="flex items-center gap-3">
+              <a
+                href="https://github.com/OmShrikhande"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-2 rounded-xl bg-[var(--color-surface)] hover:bg-[var(--color-surface-hover)] text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)] transition-colors border border-[var(--color-surface-border)] hover:border-[var(--color-accent)]"
+                aria-label="GitHub"
+              >
+                <Github size={16} />
+              </a>
+              <a
+                href="https://linkedin.com/in/om-shrikhande-37108926a"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-2 rounded-xl bg-[var(--color-surface)] hover:bg-[var(--color-surface-hover)] text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)] transition-colors border border-[var(--color-surface-border)] hover:border-[var(--color-accent)]"
+                aria-label="LinkedIn"
+              >
+                <Linkedin size={16} />
+              </a>
+              <a
+                href="mailto:omshrikhande@gmail.com"
+                className="p-2 rounded-xl bg-[var(--color-surface)] hover:bg-[var(--color-surface-hover)] text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)] transition-colors border border-[var(--color-surface-border)] hover:border-[var(--color-accent)]"
+                aria-label="Email"
+              >
+                <Mail size={16} />
+              </a>
             </div>
 
-            <button
-              onClick={scrollToTop}
-              className="inline-flex items-center gap-2 text-xs font-mono text-slate-400 hover:text-white transition-colors"
-            >
-              <span>Back to top</span>
-              <ArrowUp size={14} />
-            </button>
+            <div className="pt-2">
+              <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono bg-emerald-500/10 border border-emerald-500/30 text-emerald-500">
+                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                Available for engineering opportunities
+              </span>
+            </div>
           </div>
         </div>
 
-        {/* Bottom Bar */}
-        <div className="pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-          <p>© {currentYear} Om Shrikhande. All rights reserved.</p>
-          <div className="flex items-center gap-4">
-            <span className="text-slate-400">Nagpur, India</span>
-            <span>•</span>
-            <span className="text-emerald-400">Available for Opportunities</span>
-          </div>
+        {/* Bottom Strip */}
+        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-[var(--color-text-muted)]">
+          <p>© 2026 Om Shrikhande · Built with React 19 & TypeScript · Nagpur, India</p>
+          <button
+            onClick={scrollToTop}
+            className="flex items-center gap-1.5 hover:text-[var(--color-accent)] transition-colors"
+          >
+            <span>Back to top</span>
+            <ArrowUp size={13} />
+          </button>
         </div>
       </div>
     </footer>

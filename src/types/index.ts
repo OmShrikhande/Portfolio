@@ -10,6 +10,7 @@ export interface Project {
   liveLink?: string;
   featured: boolean;
   order: number;
+  date?: string;
 }
 
 export interface Experience {

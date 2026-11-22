@@ -12,8 +12,8 @@ interface HumanizedTypingProps {
 export default function HumanizedTyping({
   phrases,
   className = '',
-  typingSpeed = 65,
-  deletingSpeed = 35,
+  typingSpeed = 50,
+  deletingSpeed = 30,
   pauseDuration = 2200,
 }: HumanizedTypingProps) {
   const [currentPhraseIndex, setCurrentPhraseIndex] = useState(0)
@@ -47,11 +47,11 @@ export default function HumanizedTyping({
       if (currentText.length < currentFullPhrase.length) {
         // Humanized typing cadence: subtle variable delay + pause on punctuation
         const nextChar = currentFullPhrase[currentText.length]
-        let delay = typingSpeed + (Math.random() * 40 - 20)
+        let delay = typingSpeed + (Math.random() * 30 - 15)
         if (nextChar === ',' || nextChar === ';' || nextChar === '-') {
-          delay += 180
+          delay += 160
         } else if (nextChar === '.' || nextChar === '!' || nextChar === '?') {
-          delay += 250
+          delay += 220
         }
 
         const timer = setTimeout(() => {
@@ -65,12 +65,14 @@ export default function HumanizedTyping({
   }, [currentText, isDeleting, isPaused, currentPhraseIndex, phrases, typingSpeed, deletingSpeed, pauseDuration])
 
   return (
-    <span className={`inline-flex items-center font-mono ${className}`}>
+    <span className={`inline font-mono ${className}`}>
       <span>{currentText}</span>
+      {/* Inline cursor: always flows directly behind the last character even across line wraps */}
       <motion.span
         animate={{ opacity: [1, 0, 1] }}
         transition={{ duration: 0.8, repeat: Infinity, ease: 'linear' }}
-        className="inline-block w-2 sm:w-2.5 h-6 sm:h-8 ml-1 bg-sky-400 rounded-sm align-middle"
+        className="inline-block w-2 sm:w-2.5 h-[1.1em] ml-1 bg-[var(--color-accent)] rounded-sm align-middle shadow-[0_0_8px_var(--color-accent-glow)]"
+        aria-hidden="true"
       />
     </span>
   )

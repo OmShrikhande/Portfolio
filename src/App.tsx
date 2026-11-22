@@ -6,7 +6,10 @@ import CustomCursor from '@components/CustomCursor'
 import LoadingScreen from '@components/LoadingScreen'
 import BackToTop from '@components/BackToTop'
 import SeasonalAtmosphere from '@components/SeasonalAtmosphere'
+import StarfieldCanvas from '@components/StarfieldCanvas'
+import VantaTopologyBackground from '@components/VantaTopologyBackground'
 import { SeasonProvider } from '@context/SeasonContext'
+import { ThemeProvider } from '@theme/ThemeContext'
 import Home from '@pages/Home'
 import About from '@pages/About'
 import Projects from '@pages/Projects'
@@ -125,9 +128,11 @@ function MainApp() {
   useSmoothScroll()
 
   return (
-    <div className="min-h-screen bg-dark-bg text-slate-100 flex flex-col relative overflow-x-hidden selection:bg-sky-500/20 selection:text-white">
-      <CustomCursor />
-      <SeasonalAtmosphere />
+    <div className="min-h-screen bg-[var(--color-bg)] text-[var(--color-text-primary)] flex flex-col relative overflow-x-hidden selection:bg-[var(--color-accent)] selection:text-white transition-colors duration-300">
+      {/* Custom cursor commented out to prevent floating artifacts on screenshots */}
+      {/* <CustomCursor /> */}
+      {/* Vanta.js Topology animated background */}
+      <VantaTopologyBackground />
       <LoadingScreen />
       <Navigation />
       <main className="flex-1 relative z-10">
@@ -141,10 +146,12 @@ function MainApp() {
 
 export default function App() {
   return (
-    <SeasonProvider>
-      <Router future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
-        <MainApp />
-      </Router>
-    </SeasonProvider>
+    <ThemeProvider>
+      <SeasonProvider>
+        <Router future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+          <MainApp />
+        </Router>
+      </SeasonProvider>
+    </ThemeProvider>
   )
 }
