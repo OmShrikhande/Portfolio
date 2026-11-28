@@ -282,7 +282,7 @@ export default function Projects() {
     title: 'Engineered Projects & Custom Software | Om Shrikhande (Nagpur, India)',
     description:
       'Explore 52+ open-source repositories and production systems by Om Shrikhande. React, React Native, Flutter, Next.js, MERN stack, WebRTC live streaming, and MT5 algorithmic trading bots.',
-    canonicalUrl: 'https://omshrikhande.dev/projects',
+    canonicalUrl: 'https://omshrikhande.work.gd/projects',
   })
 
   const filteredProjects = useMemo(() => {

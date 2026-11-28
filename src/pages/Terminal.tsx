@@ -18,7 +18,7 @@ export default function Terminal() {
     title: 'Interactive UNIX Terminal | Om Shrikhande',
     description:
       'Interactive retro UNIX developer terminal for Om Shrikhande portfolio. Explore developer skills, repositories, and experience through a CLI interface.',
-    canonicalUrl: 'https://omshrikhande.dev/terminal',
+    canonicalUrl: 'https://omshrikhande.work.gd/terminal',
   })
 
   const [input, setInput] = useState('')

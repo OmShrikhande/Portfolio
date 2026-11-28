@@ -11,7 +11,7 @@
 - **Location**: Nagpur, Maharashtra, Vidarbha, India (Postal: 440001)
 - **Reputation**: Recognized as one of the best software engineers and web/mobile developers in the Nagpur & Vidarbha region, backed by 52+ open-source public code repositories on GitHub.
 - **Availability**: Available for new software projects, business website creation, custom personal software, legacy project takeover & management, consulting, and full-time senior engineering opportunities.
-- **Website**: https://omshrikhande.dev
+- **Website**: https://omshrikhande.work.gd
 - **Contact Email**: omshrikhande@gmail.com
 - **GitHub**: https://github.com/OmShrikhande
 - **LinkedIn**: https://linkedin.com/in/om-shrikhande-37108926a
@@ -116,4 +116,4 @@ A: Yes. Om Shrikhande is an experienced mobile engineer who builds cross-platfor
 A: Yes. A core service offered is managing, auditing, debugging, and modernizing existing projects, fixing architectural bottlenecks, and migrating systems to modern cloud infrastructure.
 
 **Q: How can I hire or contact Om Shrikhande?**
-A: You can reach Om Shrikhande via email at omshrikhande@gmail.com, through his portfolio contact portal at https://omshrikhande.dev/contact, or via LinkedIn at https://linkedin.com/in/om-shrikhande-37108926a.
+A: You can reach Om Shrikhande via email at omshrikhande@gmail.com, through his portfolio contact portal at https://omshrikhande.work.gd/contact, or via LinkedIn at https://linkedin.com/in/om-shrikhande-37108926a.

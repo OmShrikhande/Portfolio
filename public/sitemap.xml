@@ -6,17 +6,17 @@
 >
   <!-- 1. Homepage / Main Profile -->
   <url>
-    <loc>https://omshrikhande.dev/</loc>
+    <loc>https://omshrikhande.work.gd/</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://omshrikhande.dev/images/om-portrait.jpg</image:loc>
+      <image:loc>https://omshrikhande.work.gd/images/om-portrait.jpg</image:loc>
       <image:title>Om Shrikhande - Full-Stack Software Engineer &amp; System Architect</image:title>
       <image:caption>Om Shrikhande - Software engineer specialized in React, Node.js, Python, and distributed systems</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://omshrikhande.dev/images/om-og-card.jpg</image:loc>
+      <image:loc>https://omshrikhande.work.gd/images/om-og-card.jpg</image:loc>
       <image:title>Om Shrikhande Engineering Portfolio Preview</image:title>
       <image:caption>High-throughput WebRTC systems, algorithmic trading engines, and biometric security</image:caption>
     </image:image>
@@ -24,12 +24,12 @@
 
   <!-- 2. Engineered Projects & Repositories Gallery (High Traffic Driver) -->
   <url>
-    <loc>https://omshrikhande.dev/projects</loc>
+    <loc>https://omshrikhande.work.gd/projects</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://omshrikhande.dev/images/proxstream-app.jpg</image:loc>
+      <image:loc>https://omshrikhande.work.gd/images/proxstream-app.jpg</image:loc>
       <image:title>ProxStream - WebRTC 24/7 Live Video Streaming Platform</image:title>
       <image:caption>LiveKit media server VPS orchestration with real-time video streaming, battles, and chat</image:caption>
     </image:image>
@@ -52,12 +52,12 @@
 
   <!-- 3. About & Engineering Background -->
   <url>
-    <loc>https://omshrikhande.dev/about</loc>
+    <loc>https://omshrikhande.work.gd/about</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://omshrikhande.dev/images/om-formal.jpg</image:loc>
+      <image:loc>https://omshrikhande.work.gd/images/om-formal.jpg</image:loc>
       <image:title>Om Shrikhande - Professional Background &amp; Experience</image:title>
       <image:caption>Experience across full-stack distributed systems, trading bots, and biometric security</image:caption>
     </image:image>
@@ -65,7 +65,7 @@
 
   <!-- 4. Contact & Consulting Inquiries -->
   <url>
-    <loc>https://omshrikhande.dev/contact</loc>
+    <loc>https://omshrikhande.work.gd/contact</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
@@ -73,7 +73,7 @@
 
   <!-- 5. Interactive UNIX Terminal Portfolio -->
   <url>
-    <loc>https://omshrikhande.dev/terminal</loc>
+    <loc>https://omshrikhande.work.gd/terminal</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>

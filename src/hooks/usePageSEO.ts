@@ -13,7 +13,7 @@ export function usePageSEO({
   description = 'Official portfolio of Om Shrikhande — Full-Stack Software Engineer & System Architect. Building high-throughput WebRTC streaming, algorithmic MT5 trading bots, and 52+ open-source GitHub repositories.',
   canonicalUrl,
   ogType = 'website',
-  ogImage = 'https://omshrikhande.dev/images/om-og-card.jpg',
+  ogImage = 'https://omshrikhande.work.gd/images/om-og-card.jpg',
 }: SEOProps) {
   useEffect(() => {
     // 1. Update document title

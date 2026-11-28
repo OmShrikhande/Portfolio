@@ -9,7 +9,7 @@ export default function Contact() {
     title: 'Hire the Best Developer in Nagpur & Vidarbha | Om Shrikhande',
     description:
       'Contact Om Shrikhande for portfolio & business website making, cross-platform mobile apps (React Native, Flutter, iOS), custom personal software, and managing existing projects in Nagpur, Maharashtra.',
-    canonicalUrl: 'https://omshrikhande.dev/contact',
+    canonicalUrl: 'https://omshrikhande.work.gd/contact',
   })
 
   const [formData, setFormData] = useState({

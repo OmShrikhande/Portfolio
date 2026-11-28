@@ -32,7 +32,7 @@ export default function Home() {
     title: 'Om Shrikhande | Full-Stack Software Engineer & System Architect',
     description:
       'Official portfolio of Om Shrikhande — Full-Stack Software Engineer & System Architect. Building high-throughput WebRTC streaming, algorithmic MT5 trading bots, biometric security (OpenCV), and 52+ open-source GitHub repositories.',
-    canonicalUrl: 'https://omshrikhande.dev/',
+    canonicalUrl: 'https://omshrikhande.work.gd/',
   })
 
   const featuredProjects = [

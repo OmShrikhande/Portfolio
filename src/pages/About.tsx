@@ -30,7 +30,7 @@ export default function About() {
     title: 'About Om Shrikhande | Best Full-Stack & Mobile Developer in Nagpur, Maharashtra',
     description:
       'Learn about Om Shrikhande, top software engineer in Nagpur, Vidarbha (Maharashtra), India. Expertise in React, React Native, Flutter, MERN stack, Linux architectures, and custom software.',
-    canonicalUrl: 'https://omshrikhande.dev/about',
+    canonicalUrl: 'https://omshrikhande.work.gd/about',
   })
 
   const containerVariants = {

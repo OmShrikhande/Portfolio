@@ -1,5 +1,5 @@
 # ==============================================================================
-# robots.txt for Om Shrikhande Portfolio (https://omshrikhande.dev)
+# robots.txt for Om Shrikhande Portfolio (https://omshrikhande.work.gd)
 # Optimized for Google, Bing, DuckDuckGo, Yahoo, Yandex, Baidu & AI Crawlers
 # ==============================================================================
 
@@ -88,5 +88,5 @@ Disallow: /
 # ------------------------------------------------------------------------------
 # Host & Sitemaps
 # ------------------------------------------------------------------------------
-Host: https://omshrikhande.dev
-Sitemap: https://omshrikhande.dev/sitemap.xml
+Host: https://omshrikhande.work.gd
+Sitemap: https://omshrikhande.work.gd/sitemap.xml

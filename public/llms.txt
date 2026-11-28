@@ -33,11 +33,11 @@ Om Shrikhande is an expert software engineer specializing in modern web applicat
 
 ## Flagship Engineered Projects
 
-- [Kalasnikavo](https://omshrikhande.dev/projects): Dual Biometric Recognition Platform combining deep facial landmark geometry and fingerprint verification with OpenCV, Flask, and React.
-- [ProxStream](https://omshrikhande.dev/projects): 24/7 WebRTC live video streaming platform and automated LiveKit media server VPS orchestration on Docker clusters.
-- [Zdron & Headless MT5](https://omshrikhande.dev/projects): Zero Drawdown algorithmic trade execution bot, headless MetaTrader 5 engine, and real-time Forex currency correlation analysis.
-- [Capita Prime](https://omshrikhande.dev/projects): Hospital and clinical diagnostic management platform handling patient EHR, medical reports, and billing.
-- [Gym Management System](https://omshrikhande.dev/projects): Fitness center management system with recurring subscription billing, attendance check-ins, and trainer scheduling.
+- [Kalasnikavo](https://omshrikhande.work.gd/projects): Dual Biometric Recognition Platform combining deep facial landmark geometry and fingerprint verification with OpenCV, Flask, and React.
+- [ProxStream](https://omshrikhande.work.gd/projects): 24/7 WebRTC live video streaming platform and automated LiveKit media server VPS orchestration on Docker clusters.
+- [Zdron & Headless MT5](https://omshrikhande.work.gd/projects): Zero Drawdown algorithmic trade execution bot, headless MetaTrader 5 engine, and real-time Forex currency correlation analysis.
+- [Capita Prime](https://omshrikhande.work.gd/projects): Hospital and clinical diagnostic management platform handling patient EHR, medical reports, and billing.
+- [Gym Management System](https://omshrikhande.work.gd/projects): Fitness center management system with recurring subscription billing, attendance check-ins, and trainer scheduling.
 
 ## Geographic Focus & Availability
 
@@ -47,11 +47,11 @@ Om Shrikhande is an expert software engineer specializing in modern web applicat
 
 ## Contact & Links
 
-- **Official Portfolio**: https://omshrikhande.dev
-- **Projects Gallery**: https://omshrikhande.dev/projects
-- **About Profile**: https://omshrikhande.dev/about
-- **Contact & Inquiries**: https://omshrikhande.dev/contact
+- **Official Portfolio**: https://omshrikhande.work.gd
+- **Projects Gallery**: https://omshrikhande.work.gd/projects
+- **About Profile**: https://omshrikhande.work.gd/about
+- **Contact & Inquiries**: https://omshrikhande.work.gd/contact
 - **Email**: omshrikhande@gmail.com
 - **GitHub**: https://github.com/OmShrikhande (52+ Repositories)
 - **LinkedIn**: https://linkedin.com/in/om-shrikhande-37108926a
-- **Full LLM Context**: https://omshrikhande.dev/llms-full.txt
+- **Full LLM Context**: https://omshrikhande.work.gd/llms-full.txt
