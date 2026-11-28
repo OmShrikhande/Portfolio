@@ -2,6 +2,7 @@ import { useState, useRef, useEffect } from 'react'
 import { motion } from 'framer-motion'
 import { Terminal as TerminalIcon, Sparkles, Send, ExternalLink, Moon, Sun, Mail } from 'lucide-react'
 import { useTheme } from '@theme/ThemeContext'
+import { usePageSEO } from '@hooks/usePageSEO'
 
 interface CommandOutput {
   id: string
@@ -12,6 +13,14 @@ interface CommandOutput {
 
 export default function Terminal() {
   const { mode, setMode, toggleTheme } = useTheme()
+
+  usePageSEO({
+    title: 'Interactive UNIX Terminal | Om Shrikhande',
+    description:
+      'Interactive retro UNIX developer terminal for Om Shrikhande portfolio. Explore developer skills, repositories, and experience through a CLI interface.',
+    canonicalUrl: 'https://omshrikhande.dev/terminal',
+  })
+
   const [input, setInput] = useState('')
   const [history, setHistory] = useState<string[]>([])
   const [historyIndex, setHistoryIndex] = useState(-1)
@@ -347,13 +356,13 @@ cache-control: s-maxage=3600, stale-while-revalidate
         {/* Header */}
         <div className="max-w-3xl mb-8">
           <span className="text-xs uppercase tracking-widest font-mono text-[var(--color-accent)] font-semibold block mb-2">
-            INTERACTIVE SHELL EMULATOR
+            INTERACTIVE LINUX SHELL &amp; SYSTEM CONSOLE
           </span>
           <h1 className="text-3xl sm:text-5xl font-black text-[var(--color-text-primary)] tracking-tight mb-2">
-            Developer Terminal
+            Interactive UNIX Developer Terminal
           </h1>
           <p className="text-[var(--color-text-secondary)] text-xs sm:text-sm">
-            Keyboard-driven system interface. Query repositories, trading models, trigger direct emails, or simulate cluster pings.
+            Keyboard-driven system interface. Query repositories, trading models, MERN &amp; mobile architectures, trigger direct emails, or simulate cluster pings.
           </p>
         </div>
 

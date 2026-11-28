@@ -1,6 +1,92 @@
-# https://www.robotstxt.org/robotstxt.html
+# ==============================================================================
+# robots.txt for Om Shrikhande Portfolio (https://omshrikhande.dev)
+# Optimized for Google, Bing, DuckDuckGo, Yahoo, Yandex, Baidu & AI Crawlers
+# ==============================================================================
+
+# Global Crawler Rules
 User-agent: *
 Allow: /
+Allow: /about
+Allow: /projects
+Allow: /terminal
+Allow: /contact
+Allow: /images/
+Allow: /vendor/
+Allow: /sitemap.xml
+Allow: /site.webmanifest
+Allow: /llms.txt
+Allow: /llms-full.txt
 
-# Sitemap
+# ------------------------------------------------------------------------------
+# Major Search Engine Crawlers (Explicit Unrestricted Access)
+# ------------------------------------------------------------------------------
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /images/
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+# ------------------------------------------------------------------------------
+# Modern AI Search & Retrieval Bots (Enable Search Grounding & Direct Citations)
+# Enables ChatGPT Search, Perplexity, Claude & Gemini to cite Om Shrikhande
+# ------------------------------------------------------------------------------
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+# ------------------------------------------------------------------------------
+# Disallow Scraping / Malicious / Resource-Draining Crawlers
+# ------------------------------------------------------------------------------
+User-agent: spbot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+# ------------------------------------------------------------------------------
+# Host & Sitemaps
+# ------------------------------------------------------------------------------
+Host: https://omshrikhande.dev
 Sitemap: https://omshrikhande.dev/sitemap.xml

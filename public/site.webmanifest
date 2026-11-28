@@ -1,21 +1,49 @@
 {
-  "name": "Om Shrikhande - Portfolio",
+  "name": "Om Shrikhande — Full-Stack Software Engineer & System Architect",
   "short_name": "Om Shrikhande",
-  "description": "Full-Stack Software Engineer & System Architect Portfolio",
+  "description": "Engineering portfolio of Om Shrikhande. Specialized in high-throughput WebRTC streaming, algorithmic trading bots, biometric security, and full-stack systems.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#080d1a",
-  "theme_color": "#080d1a",
+  "orientation": "portrait-primary",
+  "background_color": "#050810",
+  "theme_color": "#ff1e38",
+  "categories": ["portfolio", "developer", "technology", "engineering", "productivity"],
   "icons": [
     {
       "src": "/images/om-avatar.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     },
     {
       "src": "/images/om-avatar.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Projects (52+ Repositories)",
+      "short_name": "Projects",
+      "description": "Browse production systems, trading bots, and biometric AI platforms",
+      "url": "/projects",
+      "icons": [{ "src": "/images/om-avatar.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "About & Experience",
+      "short_name": "About",
+      "description": "Background, technical skills, and engineering trajectory",
+      "url": "/about",
+      "icons": [{ "src": "/images/om-avatar.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Interactive Terminal",
+      "short_name": "Terminal",
+      "description": "Interactive retro UNIX terminal portfolio",
+      "url": "/terminal",
+      "icons": [{ "src": "/images/om-avatar.png", "sizes": "192x192" }]
     }
   ]
 }

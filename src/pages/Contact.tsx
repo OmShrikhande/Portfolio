@@ -2,8 +2,16 @@ import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { Mail, MapPin, Send, CheckCircle, Github, Linkedin, Clock, ArrowRight, ShieldCheck } from 'lucide-react'
 import GlassCard from '@components/GlassCard'
+import { usePageSEO } from '@hooks/usePageSEO'
 
 export default function Contact() {
+  usePageSEO({
+    title: 'Hire the Best Developer in Nagpur & Vidarbha | Om Shrikhande',
+    description:
+      'Contact Om Shrikhande for portfolio & business website making, cross-platform mobile apps (React Native, Flutter, iOS), custom personal software, and managing existing projects in Nagpur, Maharashtra.',
+    canonicalUrl: 'https://omshrikhande.dev/contact',
+  })
+
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -37,14 +45,14 @@ export default function Contact() {
         {/* Header */}
         <div className="max-w-3xl mb-12">
           <span className="text-xs uppercase tracking-widest font-mono text-[var(--color-accent)] font-semibold block mb-2">
-            COLLABORATION & INQUIRIES
+            CONSULTING, BUSINESS WEBSITES &amp; CUSTOM SOFTWARE · NAGPUR &amp; GLOBAL
           </span>
           <h1 className="text-4xl sm:text-6xl font-black text-[var(--color-text-primary)] tracking-tight mb-3">
-            Get In Touch
+            Hire the Best Developer in Nagpur &amp; Vidarbha
           </h1>
           <p className="text-[var(--color-text-secondary)] text-sm sm:text-base leading-relaxed">
-            Have a project in mind, an architectural challenge, or an opportunity? Reach out directly
-            or submit an inquiry below.
+            Need a high-converting portfolio or business website, cross-platform mobile app (React Native, Flutter, iOS),
+            custom personal software, or senior engineering to manage and optimize your existing project? Let's connect.
           </p>
         </div>
 
@@ -57,19 +65,23 @@ export default function Contact() {
               <ul className="space-y-2 text-xs sm:text-sm text-[var(--color-text-secondary)]">
                 <li className="flex items-center gap-2.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-accent)]" />
-                  <span>Full-Stack Engineering & Leadership Roles</span>
+                  <span>Portfolio &amp; High-Converting Business Website Making</span>
                 </li>
                 <li className="flex items-center gap-2.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-accent)]" />
-                  <span>Algorithmic Trading & Telegram Bot Development</span>
+                  <span>Mobile App Development (React Native, Flutter, Dart, iOS)</span>
                 </li>
                 <li className="flex items-center gap-2.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-accent)]" />
-                  <span>Biometrics & Computer Vision Prototyping</span>
+                  <span>Managing, Bug-Fixing &amp; Modernizing Existing Projects</span>
                 </li>
                 <li className="flex items-center gap-2.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-accent)]" />
-                  <span>WebRTC Media & Low-Latency Streaming</span>
+                  <span>Full-Stack MERN, Next.js &amp; Linux Cloud Systems</span>
+                </li>
+                <li className="flex items-center gap-2.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-accent)]" />
+                  <span>Custom Personal Software, Trading Bots &amp; Biometrics</span>
                 </li>
               </ul>
 

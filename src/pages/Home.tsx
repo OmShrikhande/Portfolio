@@ -23,9 +23,17 @@ import HumanizedTyping from '@components/HumanizedTyping'
 import TechSphere from '@components/TechSphere'
 import GlassCard from '@components/GlassCard'
 import { useSeason } from '@context/SeasonContext'
+import { usePageSEO } from '@hooks/usePageSEO'
 
 export default function Home() {
   const { theme } = useSeason()
+
+  usePageSEO({
+    title: 'Om Shrikhande | Full-Stack Software Engineer & System Architect',
+    description:
+      'Official portfolio of Om Shrikhande — Full-Stack Software Engineer & System Architect. Building high-throughput WebRTC streaming, algorithmic MT5 trading bots, biometric security (OpenCV), and 52+ open-source GitHub repositories.',
+    canonicalUrl: 'https://omshrikhande.dev/',
+  })
 
   const featuredProjects = [
     {
@@ -149,10 +157,11 @@ export default function Home() {
               {/* Authoritative Title & Humanized Typing */}
               <div className="mb-6">
                 <span className="text-xs uppercase tracking-widest font-mono text-[var(--color-accent)] font-semibold block mb-2">
-                  FULL-STACK SOFTWARE ENGINEER & DISTRIBUTED SYSTEMS
+                  FULL-STACK, MOBILE &amp; SYSTEMS ARCHITECT · NAGPUR, INDIA
                 </span>
                 <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tight text-[var(--color-text-primary)] leading-[1.05] mb-3">
                   Om Shrikhande
+                  <span className="sr-only"> — Best Full-Stack, React Native, Flutter &amp; Custom Software Developer in Nagpur, Maharashtra</span>
                 </h1>
 
                 {/* Sleek Minimal Accent Bar */}
@@ -175,9 +184,9 @@ export default function Home() {
 
               {/* Value Proposition */}
               <p className="text-sm sm:text-base md:text-lg text-[var(--color-text-secondary)] max-w-2xl mb-8 leading-relaxed font-normal">
-                Full-stack software engineer with <strong>52+ open-source repositories</strong> on GitHub.
-                Specialized in high-throughput trading execution engines, biometric computer vision
-                systems, and low-latency cloud infrastructure with React, Node.js, and Python.
+                Lead full-stack software engineer and mobile app developer in Nagpur, Maharashtra (Vidarbha) with{' '}
+                <strong>52+ open-source repositories</strong> on GitHub. Specialized in React, React Native, Flutter (iOS &amp; Android),
+                Next.js, MERN stack, Linux architectures, portfolio &amp; business website making, custom software development, and managing existing projects.
               </p>
 
               {/* CTAs & Liquid Glass Buttons */}

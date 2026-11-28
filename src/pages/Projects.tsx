@@ -5,6 +5,7 @@ import { Github, ExternalLink, Search, Star, ArrowRight, ShieldCheck, Sparkles, 
 import { Project } from '@types/index'
 import GlassCard from '@components/GlassCard'
 import ProjectCorridor3D from '@components/ProjectCorridor3D'
+import { usePageSEO } from '@hooks/usePageSEO'
 
 const projectsData: Project[] = [
   {
@@ -277,6 +278,13 @@ export default function Projects() {
   const [searchTerm, setSearchTerm] = useState('')
   const [sortBy, setSortBy] = useState<'featured' | 'name' | 'date'>('featured')
 
+  usePageSEO({
+    title: 'Engineered Projects & Custom Software | Om Shrikhande (Nagpur, India)',
+    description:
+      'Explore 52+ open-source repositories and production systems by Om Shrikhande. React, React Native, Flutter, Next.js, MERN stack, WebRTC live streaming, and MT5 algorithmic trading bots.',
+    canonicalUrl: 'https://omshrikhande.dev/projects',
+  })
+
   const filteredProjects = useMemo(() => {
     let filtered =
       selectedCategory === 'all'
@@ -377,14 +385,14 @@ export default function Projects() {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div className="max-w-3xl">
             <span className="text-xs uppercase tracking-widest font-mono text-[var(--color-accent)] font-semibold block mb-2">
-              OPEN SOURCE & COMMERCIAL SYSTEMS
+              OPEN SOURCE, BUSINESS WEBSITES &amp; CUSTOM SOFTWARE · NAGPUR &amp; GLOBAL
             </span>
             <h1 className="text-4xl sm:text-6xl font-black text-[var(--color-text-primary)] tracking-tight mb-3">
-              Engineered Projects
+              Engineered Projects &amp; Software Systems
             </h1>
             <p className="text-[var(--color-text-secondary)] text-sm sm:text-base leading-relaxed">
-              A comprehensive catalog of production systems, multi-modal biometric security platforms,
-              algorithmic trading execution engines, WebRTC streaming infrastructure, and mobile tools.
+              Production systems, cross-platform mobile apps (React Native, Flutter, iOS), business websites, multi-modal biometric security platforms,
+              algorithmic trading engines, and scalable full-stack MERN &amp; Linux architectures.
             </p>
           </div>
 

@@ -1,0 +1,57 @@
+# Om Shrikhande
+
+> Full-Stack Software Engineer, Mobile App Developer & System Architect based in Nagpur, Maharashtra (Vidarbha), India. Recognized as a top developer in the region with 52+ open-source repositories on GitHub.
+
+Om Shrikhande is an expert software engineer specializing in modern web applications, cross-platform mobile apps (iOS & Android), high-concurrency backend services, and custom software solutions. Serving clients across Nagpur, Vidarbha, Maharashtra, India, and internationally.
+
+## Core Technical Specializations
+
+- **Frontend & Web Engineering**: React, Next.js, HTML5, CSS3, JavaScript (ES6+), TypeScript, Tailwind CSS, WebGL, 3D Canvas
+- **Mobile App Development**: React Native (iOS & Android), Flutter, Dart, Expo, Native Mobile Integrations
+- **Backend & Full-Stack MERN**: Node.js, Express.js, MongoDB, React, Next.js, REST APIs, WebSockets, GraphQL
+- **Systems & Cloud**: Linux VPS Orchestration, Docker Containers, WebRTC, LiveKit SFU, Python, Flask, OpenCV Computer Vision
+- **Algorithmic & Financial Systems**: MetaTrader 5 (MQL5), Python Automated Trading Engines, Zero Drawdown Execution Bots
+
+## Client & Business Services Offered
+
+1. **Portfolio & Modern Business Website Making**
+   - High-performance, bespoke business websites engineered for maximum conversion, ultra-fast Core Web Vitals, and responsive design across all devices.
+   - Interactive, award-winning developer portfolios with 3D perspectives, animations, and custom typography.
+
+2. **Cross-Platform Mobile App Development (iOS & Android)**
+   - Production mobile applications built using React Native and Flutter with Dart.
+   - Smooth 60fps native performance, offline persistence, push notifications, and App Store / Google Play store publishing.
+
+3. **Custom Personal & Enterprise Software Development**
+   - Custom business software, ERP systems, diagnostic laboratory management portals (e.g. Capita Prime), and gym/facility management platforms.
+   - Biometric computer vision applications combining facial landmark and fingerprint verification (Kalasnikavo).
+
+4. **Managing, Auditing & Modernizing Existing Projects**
+   - Taking over legacy codebases, resolving stubborn bugs, eliminating tech debt, and optimizing backend queries.
+   - Upgrading old PHP/JS websites to modern MERN / Next.js architectures.
+   - VPS server migration, Docker containerization, and automated CI/CD deployments.
+
+## Flagship Engineered Projects
+
+- [Kalasnikavo](https://omshrikhande.dev/projects): Dual Biometric Recognition Platform combining deep facial landmark geometry and fingerprint verification with OpenCV, Flask, and React.
+- [ProxStream](https://omshrikhande.dev/projects): 24/7 WebRTC live video streaming platform and automated LiveKit media server VPS orchestration on Docker clusters.
+- [Zdron & Headless MT5](https://omshrikhande.dev/projects): Zero Drawdown algorithmic trade execution bot, headless MetaTrader 5 engine, and real-time Forex currency correlation analysis.
+- [Capita Prime](https://omshrikhande.dev/projects): Hospital and clinical diagnostic management platform handling patient EHR, medical reports, and billing.
+- [Gym Management System](https://omshrikhande.dev/projects): Fitness center management system with recurring subscription billing, attendance check-ins, and trainer scheduling.
+
+## Geographic Focus & Availability
+
+- **Primary Location**: Nagpur, Maharashtra, Vidarbha, India (Pin Code: 440001+)
+- **Regional Coverage**: Nagpur, Wardha, Amravati, Chandrapur, Pune, Mumbai, Maharashtra, and All-India remote
+- **Global Availability**: Remote consulting, contract projects, and full-time software engineering roles globally (US, UK, Europe, UAE, APAC)
+
+## Contact & Links
+
+- **Official Portfolio**: https://omshrikhande.dev
+- **Projects Gallery**: https://omshrikhande.dev/projects
+- **About Profile**: https://omshrikhande.dev/about
+- **Contact & Inquiries**: https://omshrikhande.dev/contact
+- **Email**: omshrikhande@gmail.com
+- **GitHub**: https://github.com/OmShrikhande (52+ Repositories)
+- **LinkedIn**: https://linkedin.com/in/om-shrikhande-37108926a
+- **Full LLM Context**: https://omshrikhande.dev/llms-full.txt

@@ -23,8 +23,16 @@ import {
 import { Link } from 'react-router-dom'
 import GitHubActivityShowcase from '@components/GitHubActivityShowcase'
 import GlassCard from '@components/GlassCard'
+import { usePageSEO } from '@hooks/usePageSEO'
 
 export default function About() {
+  usePageSEO({
+    title: 'About Om Shrikhande | Best Full-Stack & Mobile Developer in Nagpur, Maharashtra',
+    description:
+      'Learn about Om Shrikhande, top software engineer in Nagpur, Vidarbha (Maharashtra), India. Expertise in React, React Native, Flutter, MERN stack, Linux architectures, and custom software.',
+    canonicalUrl: 'https://omshrikhande.dev/about',
+  })
+
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {
@@ -154,9 +162,11 @@ export default function About() {
                 </div>
 
                 <div className="w-full">
-                  <h1 className="text-2xl font-black text-[var(--color-text-primary)] tracking-tight">Om Shrikhande</h1>
-                  <p className="text-xs text-[var(--color-accent)] font-mono font-semibold mt-1 mb-4">
-                    Full-Stack Engineer & System Architect
+                  <h1 className="text-2xl sm:text-3xl font-black text-[var(--color-text-primary)] tracking-tight">
+                    Om Shrikhande
+                  </h1>
+                  <p className="text-xs sm:text-sm text-[var(--color-accent)] font-mono font-bold mt-1 mb-4">
+                    Lead Full-Stack, React Native &amp; Mobile Engineer · Nagpur, Maharashtra
                   </p>
 
                   {/* Profile Details List */}
