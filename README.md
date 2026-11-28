@@ -21,25 +21,34 @@
 
 ## 🌟 Overview & Design Philosophy
 
-This portfolio reflects modern, executive-level engineering standards. Moving away from clichéd "AI template" aesthetics (oversaturated cyan/magenta neons and glitch artifacts), the visual design utilizes:
+This portfolio reflects modern, executive-level engineering standards for a senior full-stack architect. Moving away from clichéd "AI template" aesthetics (generic cyan/magenta neons and toy graphics), the site features:
 
-- **Executive Obsidian Palette**: Deep, layered obsidian slate (`#080d1a`, `#0d1527`) paired with crisp platinum typography, subtle metallic borders, and natural ambient backdrops.
-- **Dynamic Seasonal Atmosphere Engine**: Intelligent seasonal particles that adapt based on the calendar month using industry-standard libraries (`react-snowfall` for winter snowflakes, 3D tumbling foliage for autumn, sakura petals for spring, and luminescent fireflies for summer).
-- **Interactive 3D Waving Digital Avatar**: Free-sized, transparent 3D avatar featuring an active hand-waving animation, interactive 3D perspective mouse tilt, and a floating welcoming speech bubble.
+- **Centralized Single-File Theme Architecture** (`src/theme/themeConfig.ts`):
+  - **Dark Mode (Default)**: Sophisticated minimalist monochrome with deep charcoal grey surfaces (`#121216`, `#18181f`) and high-precision **neon red** (`#ff1e38`) accents.
+  - **Light Mode**: Warm ivory cream (`#FFF0DC`) canvas with authoritative **deep crimson burgundy** (`#790B13`) typography, badges, and accents.
+  - Change colors and surfaces in a single config file—instant global propagation via CSS variables across cards, buttons, borders, and typography.
+- **Dynamic Seasonal Atmosphere Engine** (`falling-snow`): Intelligent seasonal particles that adapt based on the calendar month using standard libraries (`falling-snow` for winter snowflakes, 3D tumbling foliage for autumn, sakura petals for spring, and luminescent fireflies for summer).
+- **Executive System Telemetry HUD**: Interactive engineer workstation console (`HeroSystemConsole`) streaming real-time code and architecture telemetry from Om's actual systems (MT5 algorithmic trading bots, OpenCV biometric recognition, ProxStream WebRTC SFU, and structured developer manifest).
 - **Humanized Typing & Loading Dynamics**: Natural typing rhythm with variable character cadence, punctuation hesitation, and role rotation.
 - **High-Impact SEO Architecture**: Complete Open Graph, Twitter Cards, Schema.org JSON-LD (`Person`, `WebSite`, `ProfilePage`), valid `sitemap.xml`, and `robots.txt` ensuring maximum search indexability.
-- **Developer Terminal Emulator**: Interactive CLI emulator with custom commands (`help`, `season`, `skills`, `projects`, `resume`, `contact`, `achievements`).
+- **Developer Terminal Emulator**: Interactive CLI emulator with custom commands (`help`, `season`, `theme`, `skills`, `projects`, `resume`, `contact`, `achievements`).
 
 ---
 
 ## 🚀 Key Features
 
-### ❄️ 1. Dynamic Seasonal Atmosphere Engine
-Built on top of lightweight particle libraries (`react-snowfall`), dynamically rendering natural atmospheric particles based on the current season or user preference:
+### 🎨 1. Centralized Theme System (`src/theme/themeConfig.ts`)
+Control the entire aesthetic of the application from a single configuration file:
+- **Dark Theme**: Pure black/charcoal backdrop (`#09090b`), charcoal slate cards (`#121216`), neon red accent (`#ff1e38`).
+- **Light Theme**: Warm ivory cream backdrop (`#FFF0DC`), soft ivory cards (`#FFFFFF`/`#FBF2E3`), deep crimson burgundy accent (`#790B13`).
+- **One-click Theme Toggle**: Located in the navigation bar, switching color modes with seamless CSS custom property transitions.
+
+### ❄️ 2. Dynamic Seasonal Atmosphere Engine
+Built on top of lightweight particle libraries (`falling-snow`), dynamically rendering natural atmospheric particles based on the current season or user preference:
 
 | Season | Time Period | Particle Effect | Visual Theme |
 | :--- | :--- | :--- | :--- |
-| **Winter** | Dec – Feb *(Current)* | Realistic crystalline snowflakes (`react-snowfall`) | Ice Blue & Pure Platinum |
+| **Winter** | Dec – Feb *(Current)* | Realistic falling crystalline snowflakes (`falling-snow`) | Pure White (Dark) / Burgundy Crystal (Light) |
 | **Autumn** | Sep – Nov | Maple, oak, and birch leaves with 3D tumble physics | Golden Amber & Warm Russet |
 | **Spring** | Mar – May | Gentle cherry blossom (sakura) petals | Emerald Mint & Soft Rose |
 | **Summer** | Jun – Aug | Luminescent fireflies with organic pulsation | Deep Sky Azure & Sun Gold |
